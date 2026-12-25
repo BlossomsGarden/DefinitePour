@@ -1,0 +1,18 @@
+{
+  "unit": "mm",
+  "origin": "杯底，沿杯轴向杯口为正",
+  "bottom_diameter_mm": 62.700,
+  "top_diameter_mm": 97.700,
+  "height_mm": 121.000,
+  "marks": [
+    {"id": 1, "diameter_mm": 69.342, "height_mm": 32.258},
+    {"id": 2, "diameter_mm": 71.882, "height_mm": 44.450},
+    {"id": 3, "diameter_mm": 72.898, "height_mm": 51.562},
+    {"id": 4, "diameter_mm": 74.930, "height_mm": 59.182},
+    {"id": 5, "diameter_mm": 80.518, "height_mm": 92.710}
+  ],
+  "targets": {
+    "3.7": {"name": "倒橙汁", "mark_id": 1, "roi": [250, 560, 960, 960], "first": 325, "stop": 526},
+    "3.1": {"name": "倒椰浆（第二批）", "mark_id": 4, "roi": [180, 455, 1110, 1110], "first": 365, "stop": 916}
+  }
+}

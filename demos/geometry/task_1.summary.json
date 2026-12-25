@@ -1,0 +1,21 @@
+{
+  "task": "3.1",
+  "target": 4,
+  "target_mm": 59.182,
+  "confirmed": {
+    "ink": 887,
+    "geometry": 861
+  },
+  "confirmation_frames": 5,
+  "search": [
+    210,
+    278,
+    290
+  ],
+  "frames": 551,
+  "comparable": 551,
+  "projection_minus_ink_median_px": 4.984895432589326,
+  "absolute_p95_px": 11.060868467652284,
+  "last15_gap_median_px": 12.423709519949512,
+  "last15_height_median_mm": 63.02602747829322
+}

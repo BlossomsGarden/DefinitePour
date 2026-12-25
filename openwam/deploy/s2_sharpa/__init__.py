@@ -1,0 +1,43 @@
+"""S2-Sharpa 58-D WebSocket and MessagePack inference contract."""
+
+from openwam.deploy.s2_sharpa.contract import (
+    ACTION_DIM,
+    ACTION_SPACE,
+    CAMERA_NAMES,
+    DEFAULT_ACTION_HORIZON,
+    DEFAULT_PORT,
+    DEFAULT_PROMPT,
+    IMAGE_SHAPE,
+    L_ARM_SLICE,
+    L_HAND_SLICE,
+    PROTOCOL,
+    R_ARM_SLICE,
+    R_HAND_SLICE,
+    STATE_DIM,
+    S2SharpaServerConfig,
+    encode_action_prefix_for_rtc,
+    s2_absolute_to_joint_delta,
+    s2_joint_delta_to_absolute,
+    validate_request,
+)
+
+__all__ = [
+    "ACTION_DIM",
+    "ACTION_SPACE",
+    "CAMERA_NAMES",
+    "DEFAULT_ACTION_HORIZON",
+    "DEFAULT_PORT",
+    "DEFAULT_PROMPT",
+    "IMAGE_SHAPE",
+    "L_ARM_SLICE",
+    "L_HAND_SLICE",
+    "PROTOCOL",
+    "R_ARM_SLICE",
+    "R_HAND_SLICE",
+    "STATE_DIM",
+    "S2SharpaServerConfig",
+    "encode_action_prefix_for_rtc",
+    "s2_absolute_to_joint_delta",
+    "s2_joint_delta_to_absolute",
+    "validate_request",
+]
